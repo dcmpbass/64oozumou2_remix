@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "64 Oozumou 2",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "64oozumou2_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "Japan",
+    "serial": "NO2J",
+    "revision": "0"
+  },
+  "notes": "Matching progress is 4.76% bytes · 331/2,239 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
